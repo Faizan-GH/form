@@ -1,0 +1,97 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page background */
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #121212;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e0e0e0;
+}
+
+/* Form container */
+.form-container {
+    background: #1e1e1e;
+    padding: 25px 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Title */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* Inputs & textarea */
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #2a2a2a;
+    color: #ffffff;
+    outline: none;
+}
+
+/* Placeholder text */
+input::placeholder,
+textarea::placeholder {
+    color: #888;
+}
+
+/* Focus effect */
+input:focus,
+textarea:focus {
+    border-color: #4dabf7;
+}
+
+/* Textarea height */
+textarea {
+    resize: none;
+    height: 90px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #4dabf7;
+    color: #000;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+/* Button hover */
+button:hover {
+    background: #339af0;
+}
+
+/* Status text */
+#status {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
